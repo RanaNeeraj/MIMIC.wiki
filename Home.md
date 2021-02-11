@@ -1,0 +1,3 @@
+# Welcome to the MIMIC wiki!
+Environmental and host-associated microbial communities are complex ecosystems, of which many members are still unknown. Hence, it is challenging to study community dynamics and thus important to create model systems of reduced complexity that MiMiC major community functions. However, comprehensive strategies for construction of such simplified communities are lacking. Here we present MiMiC that derives the composition of the community into a minimal bacterial consortia that represents comprehensive functionality of the ecosystem. MiMiC uses an iterative scoring system based on maximal match-to-mismatch ratios of Pfams between single genomes and the metagenome
+***
